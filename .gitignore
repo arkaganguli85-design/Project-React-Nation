@@ -5,3 +5,4 @@ dist
 main.py
 .env
 *.log
+.wrangler

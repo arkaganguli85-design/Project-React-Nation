@@ -63,6 +63,8 @@ Until `ENQUIRY.formId` is filled in, the form only works in `npm run dev` (it lo
 3. Environment variables: `NODE_VERSION` = `20`. Optional but recommended once you have a domain: `SITE_URL` = `https://yourdomain.com` (no trailing slash).
 4. Deploy. Every push to `main` redeploys; other branches get preview URLs.
 
+If Cloudflare shows the newer **Workers** setup screen instead of Pages, it works too: leave the build command `npm run build` and the deploy command `npx wrangler deploy`, and add `NODE_VERSION` = `20`. `wrangler.jsonc` in the repo tells it to publish `dist/` (and to serve `404.html` for unknown addresses). The project name there must match the one in Cloudflare. Workers builds do not set `CF_PAGES_URL`, so add `SITE_URL` yourself after the first deploy.
+
 `SITE_URL` feeds the share-card tags, canonical link, `robots.txt` and `sitemap.xml` (see `vite.config.js`). If it is not set, Cloudflare's `CF_PAGES_URL` (the `*.pages.dev` address) is used, and locally they stay relative.
 
 `public/_headers` sets caching and basic security headers, `public/404.html` is the not-found page, and `public/og-image.png` is the share image (regenerate with `scripts/make-og-image.mjs`).
