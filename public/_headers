@@ -11,7 +11,7 @@
   Cache-Control: public, max-age=2592000
 
 /clients/*
-  Cache-Control: public, max-age=2592000
+  Cache-Control: public, max-age=0, must-revalidate
 
 /downloads/*
   Cache-Control: public, max-age=86400

@@ -32,22 +32,22 @@ export const OPTIONS = {
 // Do not add results or numbers until the owner confirms which to show.
 export const CLIENTS = [
   {
-    id: 'gomakeovers', name: 'GoMakeOvers', logo: 'gomakeovers.jpg', logoAlt: 'GoMakeOvers logo', tile: '#000000', fit: 'cover',
+    id: 'gomakeovers', name: 'GoMakeOvers', logo: 'gomakeovers.jpg?v=2', logoAlt: 'GoMakeOvers logo', tile: '#000000', fit: 'cover',
     about: 'Kolkata salon brand with 10 branches. We revamped its branding, built a consistent social presence and grew awareness through content, influencers and Meta ads.',
     services: ['Branding and Identity', 'Content Creation', 'Social Media Management', 'Influencer Marketing', 'Meta Ads'],
   },
   {
-    id: 'suncolor-salon', name: 'SunColor Salon', logo: 'suncolour.jpg', logoAlt: 'SunColor Salon unisex beauty salon logo', tile: '#151517', fit: 'contain',
+    id: 'suncolor-salon', name: 'SunColor Salon', logo: 'suncolour.jpg?v=2', logoAlt: 'SunColor Salon unisex beauty salon logo', tile: '#151517', fit: 'contain',
     about: 'Salon and beauty brand focused on building its digital presence and showcasing its services.',
     services: ['Profile Handling', 'Content Creation', 'Shoots', 'Influencer Marketing', 'Digital Marketing', 'Business Management'],
   },
   {
-    id: 'legal-bruz', name: 'Legal Bruz India & UK', logo: 'legal-bruz.jpg', logoAlt: 'Legal Bruz logo', tile: '#fefefe', fit: 'contain',
+    id: 'legal-bruz', name: 'Legal Bruz India & UK', logo: 'legal-bruz.jpg?v=2', logoAlt: 'Legal Bruz logo', tile: '#fefefe', fit: 'contain',
     about: 'Legal services brand catering to trademark registration and intellectual property solutions across India and the UK.',
     services: ['Profile Handling', 'Content Creation', 'Shoots', 'Digital Marketing', 'Ads'],
   },
   {
-    id: 'pgp-learning', name: 'PGP Learning', logo: 'pgp.jpg', logoAlt: 'PGP Academy logo', tile: '#fdfdfd', fit: 'contain',
+    id: 'pgp-learning', name: 'PGP Learning', logo: 'pgp.jpg?v=2', logoAlt: 'PGP Academy logo', tile: '#fdfdfd', fit: 'contain',
     about: 'Learning and education brand promoting courses through digital campaigns and course enrolments.',
     services: ['Performance Marketing', 'Course Ads', 'Campaign Marketing', 'Offline Marketing Campaign'],
   },
