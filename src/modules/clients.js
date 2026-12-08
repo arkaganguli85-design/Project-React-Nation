@@ -12,7 +12,7 @@ export function initClients() {
 
   const cards = CLIENTS.map((c) => `
     <article class="client" role="listitem">
-      <div class="client__logo"><img src="${base}clients/${c.logo}" alt="${esc(c.logoAlt)}" width="461" height="392" loading="lazy" decoding="async"></div>
+      <div class="client__logo" style="--tile:${esc(c.tile)};--fit:${esc(c.fit)}"><img src="${base}clients/${c.logo}" alt="${esc(c.logoAlt)}" loading="lazy" decoding="async"></div>
       <div class="client__body">
         <h3>${esc(c.name)}</h3>
         <p class="client__about">${esc(c.about)}</p>
